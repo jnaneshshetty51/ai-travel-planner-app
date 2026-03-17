@@ -55,7 +55,7 @@ const GenerateTrip = () => {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Please Wait .........</Text>
+      <Text style={styles.title}>Please Wait...</Text>
       <Text style={styles.paragraph}>We are working on generating your dream Trip</Text>
       <View style={styles.imageContainer}>
         <Image 

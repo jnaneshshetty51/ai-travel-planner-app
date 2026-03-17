@@ -50,7 +50,7 @@ const SelectTraveler = () => {
   
       <TouchableOpacity style={styles.button}>
         <Link href="/create-trip/Select-Dates" style={{textAlign:'center'}}>
-            <Text style={{color:Colors.white,textAlign:'center',fontFamily: 'Outfit-Medium',fontSize:20}}>Contiue</Text>
+            <Text style={{color:Colors.white,textAlign:'center',fontFamily: 'Outfit-Medium',fontSize:20}}>Continue</Text>
         </Link>
       </TouchableOpacity>
     </View>

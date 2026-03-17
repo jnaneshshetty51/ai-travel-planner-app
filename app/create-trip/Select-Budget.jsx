@@ -54,7 +54,7 @@ const SelectBudget = () => {
             />
       </View>
       <TouchableOpacity style={styles.button} onPress={onClickContinue}>
-            <Text style={{color:Colors.white,textAlign:'center',fontFamily: 'Outfit-Medium',fontSize:20}}>Contiue</Text>
+            <Text style={{color:Colors.white,textAlign:'center',fontFamily: 'Outfit-Medium',fontSize:20}}>Continue</Text>
       </TouchableOpacity>
       
     </View>

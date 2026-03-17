@@ -1,118 +1,164 @@
 <div align="center">
 
+# 🗺️ AI Travel Planner
 
+**An AI-powered travel planning app built with React Native & Expo**
 
-
-https://github.com/user-attachments/assets/27c2212e-a91d-41e1-9d4a-3fbaf0f9f5a3
-
-
-
-  <br />
-</div>
 <br />
-<div align="center">
-  <img src="https://img.shields.io/badge/-React_Native-black?style=for-the-badge&logoColor=white&logo=react&color=61DAFB" alt="react-native" />
-  <img src="https://img.shields.io/badge/-Expo-black?style=for-the-badge&logoColor=white&logo=expo&color=000000" alt="expo" />
-  <img src="https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logoColor=white&logo=typescript&color=3178C6" alt="typescript" />
-  <img src="https://img.shields.io/badge/-Firebase-black?style=for-the-badge&logoColor=white&logo=firebase&color=FFCA28" alt="firebase" />
-  <img src="https://img.shields.io/badge/-Gemini-black?style=for-the-badge&logoColor=white&logo=gemini&color=FF4500" alt="gemini" />
-  <img src="https://img.shields.io/badge/-Google_Places_API-black?style=for-the-badge&logoColor=white&logo=google&color=4285F4" alt="google-places-api" />
+
+![React Native](https://img.shields.io/badge/-React_Native-black?style=for-the-badge&logoColor=white&logo=react&color=61DAFB)
+![Expo](https://img.shields.io/badge/-Expo-black?style=for-the-badge&logoColor=white&logo=expo&color=000020)
+![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logoColor=white&logo=typescript&color=3178C6)
+![Firebase](https://img.shields.io/badge/-Firebase-black?style=for-the-badge&logoColor=white&logo=firebase&color=FFCA28)
+![Gemini](https://img.shields.io/badge/-Gemini_AI-black?style=for-the-badge&logoColor=white&logo=google&color=4285F4)
+![Google Places](https://img.shields.io/badge/-Google_Places_API-black?style=for-the-badge&logoColor=white&logo=googlemaps&color=34A853)
+
 </div>
-
-<h3 align="center">🗺️ AI-Powered Travel Planner</h3>
-<br/>
-
-<div align="left">
-  Welcome to the AI-Powered Travel Planner application! This Full Stack React Native app, developed during my learning journey, leverages advanced AI to offer personalized travel recommendations and seamless trip management, ensuring a hassle-free travel experience.
-</div>
-<br/><br/>
-
-<div>
-  ✨ Features<br/>
-  - **🌍 Trip Planning:** Create and customize travel itineraries with ease.<br/>
-  - **🔍 Personalized Recommendations:** Get AI-driven suggestions for destinations, activities, and accommodations based on your preferences.<br/>
-  - **🗺️ Interactive Maps:** Visualize your trip with detailed maps and routes.<br/>
-  - **📅 Itinerary Management:** Keep track of your travel plans and stay organized.<br/>
-  - **📱 Cross-Platform:** Available on both iOS and Android devices.<br/>
-</div>
-<br/><br/>
-
-<div>
-  ## 🛠️ Technologies Used<br/>
-  - **React Native:** A framework for building native apps using React [https://reactnative.dev/].<br/>
-  - **TypeScript:** A typed superset of JavaScript that compiles to plain JavaScript [https://typescriptlang.org/].<br/>
-  - **Gemini:** An advanced AI platform for content generation [https://gemini.com/].<br/>
-  - **Firebase:** Backend services for authentication, database, and cloud functions [https://firebase.google.com/].<br/>
-  - **Google Maps API:** Interactive maps and geolocation services [https://developers.google.com/maps].<br/>
-  - **Expo:** A platform for universal React apps [https://expo.dev/].<br/>
-</div>
-<br/><br/>
-
-<div>
-  ## 🚀 Getting Started<br/>
-
-1. **Clone the repository:**
-    ```bash
-    git clone https://github.com/yourusername/ai-travel-planner.git
-    ```
-
-2. **Install dependencies:**
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
-
-3. **Add environment variables:**
-    Create a `.env` file in the root directory and add your environment variables. Example:
-    ```env
-    EXPO_PUBLIC_API_KEY=<Your Expo API Key>
-    FIREBASE_API_KEY=<Your Firebase API Key>
-    EXPO_PUBLIC_GOOGLE_GEMINI_API_KEY=<Your Gemini API Key>
-    EXPO_PUBLIC_GOOGLE_MAP_API_KEY=<Your Google Maps API Key>
-    ```
-
-4. **Run the application:**
-    ```bash
-    npm start
-    # or
-    yarn start
-    ```
-    Use the Expo Go app on your iOS or Android device to view the app in development mode.
-</div>
-<br/><br/>
-
-<div>
-  ## 🗂️ Project Structure <br/>
-
-- `components/`: Reusable React Native components.<br/>
-- `constants/`: Application-wide constants.<br/>
-- `context/`: Context providers for managing global state.<br/>
-- `assets/`: Images, icons, and other static assets.<br/>
-</div>
-<br/><br/>
-
-<div>
-  ## 🔒 Authentication<br/><br/>
-
-The application uses Firebase for user authentication. Users can sign up, log in, and manage their profiles securely. Some features are only accessible to authenticated users.<br/><br/>
-
-## 🔄 Data Management<br/>
-
-User data is stored in Firebase, allowing for real-time updates and synchronization across devices. The app ensures data security and privacy, following best practices for handling user information.<br/><br/>
-
-## 🌟 AI Recommendations<br/>
-
-The AI algorithms analyze user preferences and travel history to suggest destinations, accommodations, and activities tailored to individual needs.
-</div>
-<br/><br/>
-
-<div>
-  ## 📧 Contact<br/>
-
-For any inquiries, please reach out to [eng.alzahraa.meky@gmail.com](eng.alzahraa.meky@gmail.com).<br/>
-or contact via WhatsApp at +96899495057.
 
 ---
 
-</div>
+## Overview
+
+AI Travel Planner is a cross-platform mobile app that generates personalized travel itineraries using Google's Gemini AI. Tell the app where you want to go, how many days, who you're traveling with, and your budget — and it builds a full trip plan including flights, hotels, and a day-by-day itinerary.
+
+---
+
+## Features
+
+- **AI Trip Generation** — Powered by Gemini 1.5 Flash; generates complete travel plans with flights, hotels, and daily activities
+- **Smart Place Search** — Google Places Autocomplete to find any destination worldwide
+- **Step-by-step Trip Wizard** — Select traveler type, travel dates (up to 5 days), and budget level
+- **Trip Management** — All trips saved to Firebase Firestore, accessible any time
+- **Firebase Auth** — Secure email/password sign-up and login
+- **Trip Details View** — Flights with booking links, hotel ratings and prices, full daily itinerary
+- **Cross-Platform** — Runs on iOS and Android via Expo Go
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | React Native + Expo SDK 54 |
+| Navigation | Expo Router (file-based routing) |
+| AI | Google Gemini 1.5 Flash (`@google/generative-ai`) |
+| Auth & Database | Firebase (Auth + Firestore) |
+| Location | Google Places Autocomplete API |
+| Photos | Google Maps Static / Places Photo API |
+| Fonts | Expo Font (Outfit family) |
+| State | React Context API |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 18+
+- [Expo Go](https://expo.dev/go) app on your iOS or Android device
+- API keys (see below)
+
+### Required API Keys
+
+| Key | Where to get it |
+|---|---|
+| `EXPO_PUBLIC_API_KEY` | Firebase Console → Project Settings → Web API Key |
+| `EXPO_PUBLIC_GOOGLE_GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/app/apikey) |
+| `EXPO_PUBLIC_GOOGLE_MAP_API_KEY` | Google Cloud Console → APIs & Services → Credentials (enable Places API + Maps Static API) |
+
+### Installation
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/jnaneshshetty51/ai-travel-planner-app.git
+   cd ai-travel-planner-app
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Create a `.env` file** in the project root
+   ```env
+   EXPO_PUBLIC_API_KEY=your_firebase_api_key
+   EXPO_PUBLIC_GOOGLE_GEMINI_API_KEY=your_gemini_api_key
+   EXPO_PUBLIC_GOOGLE_MAP_API_KEY=your_google_maps_api_key
+   ```
+
+4. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+5. **Open on your device** — Scan the QR code in the terminal with the Expo Go app
+
+---
+
+## Project Structure
+
+```
+ai-travel-planner-app/
+├── app/                        # Screens & routing (Expo Router)
+│   ├── _layout.jsx             # Root layout with context + fonts
+│   ├── index.tsx               # Auth check / entry point
+│   ├── (tabs)/                 # Bottom tab navigation
+│   │   ├── MyTrip.jsx          # User's saved trips
+│   │   ├── Discover.jsx        # Discover screen
+│   │   └── Profile.jsx         # Profile screen
+│   ├── auth/                   # Authentication screens
+│   │   ├── sign-in/
+│   │   └── sign-up/
+│   ├── create-trip/            # Trip creation wizard (5 steps)
+│   │   ├── Search-Place.jsx    # Step 1: Destination search
+│   │   ├── Select-Traveler.jsx # Step 2: Traveler type
+│   │   ├── Select-Dates.jsx    # Step 3: Travel dates
+│   │   ├── Select-Budget.jsx   # Step 4: Budget selection
+│   │   ├── Review-Trip.jsx     # Step 5: Review before generate
+│   │   └── Generate-Trip.jsx   # AI generation + loading screen
+│   └── trip-details/           # Full trip view
+├── components/                 # Reusable UI components
+│   ├── CreateTrip/
+│   ├── MyTrips/
+│   └── TripDetails/
+├── config/                     # Firebase + Gemini AI setup
+│   ├── FirebaseConfig.js
+│   └── AiModel.js
+├── constants/                  # Colors, traveler options, etc.
+├── context/                    # CreateTripContext (global trip state)
+└── assets/                     # Images, fonts
+```
+
+---
+
+## User Flow
+
+```
+Login / Sign Up
+      ↓
+  My Trips tab
+      ↓
+ Start New Trip
+      ↓
+  Search Place  →  Select Traveler  →  Select Dates  →  Select Budget  →  Review  →  Generate
+                                                                                         ↓
+                                                                               AI builds itinerary
+                                                                                         ↓
+                                                                              Saved to Firestore
+                                                                                         ↓
+                                                                              View Trip Details
+```
+
+---
+
+## Environment Notes
+
+- `.env` is gitignored — never commit your API keys
+- The Gemini API key is accessed via `process.env.EXPO_PUBLIC_GOOGLE_GEMINI_API_KEY`
+- Firebase and Google Maps keys are loaded via `react-native-dotenv` using the `@env` module alias
+
+---
+
+## License
+
+MIT
